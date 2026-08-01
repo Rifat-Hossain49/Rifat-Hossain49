@@ -26,7 +26,7 @@
 
 ## About Me
 
-- 🎓 Final-year **B.Sc. in Computer Science & Engineering** student at **Bangladesh University of Engineering and Technology (BUET)**
+- 🎓 CSE Graduate **B.Sc. in Computer Science & Engineering** student at **Bangladesh University of Engineering and Technology (BUET)**
 - 📍 Based in **Dhaka, Bangladesh**
 - 🧠 Interested in **AI/ML**, **systems programming**, **spatial data structures**, and **backend engineering**
 - 🔬 Working on research around **learning capacity-constrained R-Tree structures** for efficient spatial queries
